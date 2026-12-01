@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="fill" x1="0.15" y1="0.05" x2="0.75" y2="1">
+      <stop offset="0" stop-color="#f2434b"/>
+      <stop offset="0.38" stop-color="#c8141f"/>
+      <stop offset="0.74" stop-color="#8c0914"/>
+      <stop offset="1" stop-color="#47040b"/>
+    </linearGradient>
+    <radialGradient id="shade" cx="0.5" cy="0.95" r="0.7">
+      <stop offset="0" stop-color="#000" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spec">
+      <stop offset="0" stop-color="#fff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#e0313a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#e0313a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  
+    <g transform="translate(-4 0) rotate(-2.6 256 458)">
+      <path d="M256 142 C232 100 196 76 154 76 C92 76 44 126 44 194 C44 292 138 372 256 458 L268 380 L234 318 L276 254 L230 200 Z" fill="#2a0207" transform="translate(0 7)"/>
+      <path d="M256 142 C232 100 196 76 154 76 C92 76 44 126 44 194 C44 292 138 372 256 458 L268 380 L234 318 L276 254 L230 200 Z" fill="url(#fill)"/>
+      <path d="M256 142 C232 100 196 76 154 76 C92 76 44 126 44 194 C44 292 138 372 256 458 L268 380 L234 318 L276 254 L230 200 Z" fill="url(#shade)"/>
+      <ellipse cx="150" cy="142" rx="64" ry="28" transform="rotate(-30 150 142)" fill="url(#spec)" opacity=".75"/>
+               <path d="M256 142 L230 200 L276 254 L234 318 L268 380 L256 458" fill="none" stroke="#47040b" stroke-width="3" opacity=".7"/>
+    </g>
+  
+    <g transform="translate(4 0) rotate(2.6 256 458)">
+      <path d="M256 142 C280 100 316 76 358 76 C420 76 468 126 468 194 C468 292 374 372 256 458 L268 380 L234 318 L276 254 L230 200 Z" fill="#2a0207" transform="translate(0 7)"/>
+      <path d="M256 142 C280 100 316 76 358 76 C420 76 468 126 468 194 C468 292 374 372 256 458 L268 380 L234 318 L276 254 L230 200 Z" fill="url(#fill)"/>
+      <path d="M256 142 C280 100 316 76 358 76 C420 76 468 126 468 194 C468 292 374 372 256 458 L268 380 L234 318 L276 254 L230 200 Z" fill="url(#shade)"/>
+      <ellipse cx="366" cy="138" rx="56" ry="24" transform="rotate(28 366 138)" fill="url(#spec)" opacity=".42"/>
+               <path d="M256 142 L230 200 L276 254 L234 318 L268 380 L256 458" fill="none" stroke="#f2434b" stroke-width="3" opacity=".55"/>
+    </g>
+</svg>

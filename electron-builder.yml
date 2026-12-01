@@ -1,0 +1,36 @@
+appId: app.brokensplayer.desktop
+productName: Broken's Player
+executableName: Broken's Player
+copyright: Copyright © 2026 Broken's Player
+directories:
+  output: release
+  buildResources: assets
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - assets/**/*
+  - package.json
+asar: true
+# PowerShell must be able to read the media session script from disk.
+asarUnpack:
+  - dist-electron/media/*.ps1
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  icon: assets/icon.ico
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Broken's Player
+  uninstallDisplayName: Broken's Player
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+  artifactName: Broken's Player Setup ${version}.${ext}
+portable:
+  artifactName: Broken's Player ${version} Portable.${ext}
